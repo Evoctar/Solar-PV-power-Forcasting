@@ -1,0 +1,3 @@
+Model,MAE,RMSE,R2,NSE,Willmott,Legates
+Linear Regression (OLS),4.0872,5.1057,0.5244,0.5244,0.8351,0.3801
+Random Forest Regressor,2.0848,2.7419,0.8628,0.8628,0.9612,0.6838
